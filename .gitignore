@@ -1,0 +1,10 @@
+nbproject/private/
+build/
+dist/
+nbbuild/
+.vscode/
+*.class
+*.jar
+*.iml
+.idea/
+
